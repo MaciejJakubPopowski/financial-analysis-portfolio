@@ -81,8 +81,8 @@ The project demonstrates the practical integration of AI-assisted development wi
 
 This repository is being prepared for portfolio publication.
 
-- Research report: 52-page academic report in Polish; publication copy pending attribution and data-rights review.
-- Source code: selected research scripts pending security and rights review.
+- Research reports: [English edition (PDF)](reports/Financial_Research_Report_MaciejJakubPopowski_EN.pdf) · [Polish original (PDF)](reports/Financial_Research_Report_MaciejJakubPopowski_PL.pdf). Both editions contain 52 pages; public release remains subject to review.
+- [Source code](scripts/): 34 Python scripts and [dependencies](requirements.txt). Full reproduction requires separately obtained inputs; security and rights review remains pending.
 - Research figures and results: pending redistribution review.
 - Interactive dashboard: maintained separately; external access has not been enabled here.
 - Portfolio website: planned GitHub Pages presentation.
