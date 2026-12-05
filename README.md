@@ -84,7 +84,7 @@ This repository is being prepared for portfolio publication.
 - Research reports: [English edition (PDF)](reports/Financial_Research_Report_MaciejJakubPopowski_EN.pdf) · [Polish original (PDF)](reports/Financial_Research_Report_MaciejJakubPopowski_PL.pdf). Both editions contain 52 pages; public release remains subject to review.
 - [Source code](scripts/): 34 Python scripts and [dependencies](requirements.txt). Full reproduction requires separately obtained inputs; security and rights review remains pending.
 - Research figures and results: pending redistribution review.
-- Interactive dashboard: maintained separately; external access has not been enabled here.
+- [Launch interactive Streamlit dashboard V2.1](https://financial-analytics-research.streamlit.app/): 14 analytical modules. Hosted separately; access depends on the application's sharing settings.
 - Portfolio website: planned GitHub Pages presentation.
 
 See [Data sources and publication policy](DATA_SOURCES.md) for source provenance and publication constraints.
