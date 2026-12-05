@@ -2,9 +2,9 @@
 
 **US Equity Research | Financial Statement Analysis | Econometrics | Risk Management**
 
-Portfolio presented by **Maciej Jakub Popowski** · University of Warsaw, Faculty of Management · 2026
+Developed and authored by **Maciej Jakub Popowski** · University of Warsaw, Faculty of Management · 2026
 
-> Academic group research project. This portfolio presents the research and technical methodology; it does not claim sole authorship of the original report. Historical educational research, not investment advice.
+> Individually developed research project, formally submitted as a group academic assignment at the University of Warsaw. Historical educational research, not investment advice.
 
 ## Executive overview
 
@@ -56,6 +56,15 @@ The common-sample model comparison uses 57 monthly observations per company. Mod
 
 **Research universe:** AAPL, AMZN, CAT, GOOGL, JNJ, JPM, NEE, NEM, WMT and XOM.
 
+## Individual contribution
+
+Maciej Jakub Popowski was responsible for the complete analytical and technical implementation, including:
+
+- Development of the Python research pipeline and implementation of financial and econometric calculations.
+- Data preparation, model estimation, numerical validation and visualisation.
+- Development of the interactive Streamlit research dashboard (V2.1).
+- Interpretation of results and preparation of the complete 52-page research report.
+
 ## Technical stack
 
 Python · NumPy · pandas · SciPy · statsmodels · Matplotlib · Plotly · Streamlit
@@ -80,6 +89,6 @@ The sample is deliberately selected, with one company per sector, so company and
 
 ## Attribution and use
 
-Original research was completed as a group academic project at the University of Warsaw. Individual responsibilities and publication permissions must be established before the public release. The portfolio is presented by Maciej Jakub Popowski.
+The project was formally submitted as a group academic assignment. The analytical implementation, dashboard and report were completed individually by Maciej Jakub Popowski. This description reflects the author's account of his contribution. Publication remains subject to applicable academic requirements and third-party data rights.
 
 No third-party data or code rights are granted by this repository. Historical results are for educational and research purposes only.
