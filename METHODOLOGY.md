@@ -1,6 +1,6 @@
 # Research methodology and pipeline
 
-This document describes the original academic group project's analytical workflow. The portfolio is a publication edition, not a self-contained redistribution of the complete research dataset.
+This document describes the analytical workflow developed by Maciej Jakub Popowski for a formally group-submitted academic assignment. The portfolio is a publication edition, not a self-contained redistribution of the complete research dataset.
 
 | Script numbers | Research stage |
 | --- | --- |
