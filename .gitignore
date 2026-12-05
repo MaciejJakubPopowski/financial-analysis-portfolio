@@ -1,0 +1,34 @@
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+.vscode/
+.idea/
+
+# Local data and temporary outputs
+/data/raw/
+/data/private/
+/data/restricted/
+/logs/
+/tmp/
+/cache/
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Review before adding any third-party data or generated results.
