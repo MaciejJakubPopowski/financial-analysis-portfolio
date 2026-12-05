@@ -71,6 +71,12 @@ Python · NumPy · pandas · SciPy · statsmodels · Matplotlib · Plotly · Str
 
 The research pipeline covers data acquisition, cleaning, validation, model estimation, consolidation, visualisation and reporting. The separate Streamlit V2.1 application displays precomputed research outputs and checks their integrity; it is not the full model-estimation pipeline.
 
+## AI-Assisted Research & Development
+
+Artificial intelligence tools were extensively used throughout the project to support Python code development, debugging, analytical workflows, data visualisation, technical documentation and research report preparation.
+
+The project demonstrates the practical integration of AI-assisted development with financial analysis, econometric modelling, structured data validation and research methodology.
+
 ## Project resources
 
 This repository is being prepared for portfolio publication.
