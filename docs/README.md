@@ -1,9 +1,17 @@
 # Portfolio website
 
-This directory is reserved for the GitHub Pages presentation of the research project.
+This directory contains the English-language static research portfolio.
 
-The planned site will include an English executive overview, research methods, selected verified results, methodological limitations and links to approved project resources.
+- `index.html`: research overview, findings, methodology, individual contribution, AI-assisted development and links to the two report editions and source code.
+- `style.css`: responsive layout and visual styling.
+- `.nojekyll`: bypasses Jekyll processing.
 
-GitHub Pages is a static website. It does not execute the Python research pipeline or host the Streamlit application. The original dashboard remains in a separate repository.
+## Local preview
 
-Publication is pending review of contributor attribution, data rights, report contents and source code. No public deployment has been enabled by this documentation.
+Download the repository ZIP from GitHub, extract it, and open `docs/index.html` in a browser. Keep `style.css` beside the HTML file. The site does not require Python or a local server. Links to private GitHub files require authorised GitHub access.
+
+## Deployment
+
+The intended GitHub Pages publishing source is the `main` branch, `/docs` folder. This is a static site and does not execute the Python research pipeline or host Streamlit. The dashboard remains in a separate repository.
+
+Public deployment remains pending review of academic requirements, source code, report contents and third-party data rights. No public deployment has been enabled by this documentation.
